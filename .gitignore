@@ -1,0 +1,8 @@
+# Ignore python cache files
+__pycache__/
+*.pyc
+
+# Ignore local scanner reports and logs
+logs/
+reports/
+targets.txt
